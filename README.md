@@ -20,14 +20,18 @@ I focus on AI research and engineering recruitment, connecting researchers, engi
 | **AI Infrastructure** AI 基础设施 | Distributed training · Inference optimization · Model serving · AI systems |
 | **AI Product & Trust** 数据智能与安全 | Data science · Experimentation · AI security · Data governance |
 
-## Career Opportunities · 职业机会
+<!-- BEGIN_DAILY_FEATURED -->
+## Career Opportunities · 每日精选
 
-- Research Scientists / 研究科学家
-- Algorithm & ML Engineers / 算法及机器学习工程师
-- AI Engineering & Infrastructure Experts / AI 工程与基础设施专家
-- Technical Leads / 技术负责人
+**Updated / 更新：2026-12-23 (UTC+8)**
 
-[Explore current openings · 浏览当前招聘机会](https://alex-ai-careers.slammiylee.chatgpt.site/zh.html)
+- **AI Agent Algorithm Lead / Agent 算法负责人** · Beijing / 北京
+- **Product Data Scientist / 数据科学家** · Singapore / 新加坡
+- **LLM Algorithm Expert / 大模型算法专家** · Shenzhen / 深圳
+- **AI Security Engineer / Agent 安全工程师** · Singapore / Beijing / 新加坡 / 北京
+
+[Explore all current openings · 查看全部招聘机会](https://alex-ai-careers.slammiylee.chatgpt.site/zh.html)
+<!-- END_DAILY_FEATURED -->
 
 ## Let's Connect · 建立联系
 
