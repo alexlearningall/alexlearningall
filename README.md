@@ -2,6 +2,7 @@
 <p align="center"><strong>AI Talent Partner · Foundation Models &amp; Agents</strong></p>
 <p align="center">China · Singapore · International</p>
 <p align="center"><a href="https://alex-ai-careers.slammiylee.chatgpt.site/"><strong>AI Career Opportunities</strong></a> &nbsp;|&nbsp; <a href="https://alex-ai-careers.slammiylee.chatgpt.site/zh.html"><strong>精选 AI 招聘机会</strong></a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/alex-li-b3b848198/">LinkedIn</a></p>
+<p align="center"><a href="mailto:alexlrr@outlook.com"><strong>Email</strong>: alexlrr@outlook.com</a> &nbsp;|&nbsp; <strong>WeChat</strong>: <code>alex521821</code></p>
 
 I focus on AI research and engineering recruitment, connecting researchers, engineers and technical leaders with frontier AI teams in China and Singapore.
 
