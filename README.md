@@ -1,7 +1,7 @@
 <h1 align="center">Alex Lee</h1>
 <p align="center"><strong>AI Talent Partner · Foundation Models &amp; Agents</strong></p>
 <p align="center">China · Singapore · International</p>
-<p align="center"><a href="https://alex-ai-careers.slammiylee.chatgpt.site/"><strong>AI Career Opportunities</strong></a> &nbsp;|&nbsp; <a href="https://alex-ai-careers.slammiylee.chatgpt.site/zh.html"><strong>精选 AI 招聘机会</strong></a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/alex-li-b3b848198/">LinkedIn</a></p>
+<p align="center"><a href="https://alexlearningall.github.io/"><strong>AI Career Opportunities</strong></a> &nbsp;|&nbsp; <a href="https://alexlearningall.github.io/zh.html"><strong>精选 AI 招聘机会</strong></a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/alex-li-b3b848198/">LinkedIn</a></p>
 <p align="center"><a href="mailto:alexlrr@outlook.com"><strong>Email</strong>: alexlrr@outlook.com</a> &nbsp;|&nbsp; <strong>WeChat</strong>: <code>alex521821</code></p>
 
 I focus on AI research and engineering recruitment, connecting researchers, engineers and technical leaders with frontier AI teams in China and Singapore.
@@ -30,11 +30,11 @@ I focus on AI research and engineering recruitment, connecting researchers, engi
 - **LLM Algorithm Expert / 大模型算法专家** · Shenzhen / 深圳
 - **AI Security Engineer / Agent 安全工程师** · Singapore / Beijing / 新加坡 / 北京
 
-[Explore all current openings · 查看全部招聘机会](https://alex-ai-careers.slammiylee.chatgpt.site/zh.html)
+[Explore all current openings · 查看全部招聘机会](https://alexlearningall.github.io/zh.html)
 <!-- END_DAILY_FEATURED -->
 
 ## Let's Connect · 建立联系
 
-I value a long-term connection and a mutual fit in research direction, team scope and career goals. If you're exploring a move or simply curious about the market, feel free to connect privately on [LinkedIn](https://www.linkedin.com/in/alex-li-b3b848198/) or via the [recruiting website](https://alex-ai-careers.slammiylee.chatgpt.site/zh.html).
+I value a long-term connection and a mutual fit in research direction, team scope and career goals. If you're exploring a move or simply curious about the market, feel free to connect privately on [LinkedIn](https://www.linkedin.com/in/alex-li-b3b848198/) or via the [recruiting website](https://alexlearningall.github.io/zh.html).
 
 不论现阶段是否考虑机会，欢迎就技术方向、团队职责和职业发展交流。具体客户及候选人资料仅私下沟通。
