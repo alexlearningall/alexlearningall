@@ -23,12 +23,12 @@ I focus on AI research and engineering recruitment, connecting researchers, engi
 <!-- BEGIN_DAILY_FEATURED -->
 ## Career Opportunities · 每日精选
 
-**Updated / 更新：2026-12-24 (UTC+8)**
+**Updated / 更新：2026-12-25 (UTC+8)**
 
 - **AI Agent Algorithm Lead / Agent 算法负责人** · Beijing / 北京
-- **Data Governance & Security Lead / 数据治理与安全合规负责人** · Singapore / 新加坡
-- **LLM Training Technical Lead / LLM 训练技术负责人** · Beijing / 北京
-- **Multimodal Algorithm Expert / 多模态算法专家** · Shanghai / 上海
+- **Agent Algorithm Expert / Agent 算法专家** · Beijing / Hangzhou / 北京 / 杭州
+- **World Model Researcher / 世界模型研究员** · Beijing / 北京
+- **Inference Architect / 推理架构专家** · Shenzhen / 深圳
 
 [Explore all current openings · 查看全部招聘机会](https://alexlearningall.github.io/zh.html)
 <!-- END_DAILY_FEATURED -->
